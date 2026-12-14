@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qoder Delegate"
+  short_description: "Delegate Qoder tasks and independently verify changes"
+  default_prompt: "Use $qoder-delegate to delegate this change to Qoder, review the diff, and test it."

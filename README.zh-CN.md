@@ -2,6 +2,15 @@
 
 独立开发的本地 MCP 服务。客户端通过 stdio 向 Qoder CLI 分发任务，检查文件改动后可在同一会话中反馈审查意见。
 
+## Codex 自定义插件市场
+
+需要 Linux、Git、uvx、Python 3.11+ 及已登录的 Qoder CLI。安装后重启 Codex。插件直接从 GitHub 版本标签加载服务，包含委派 Skill，默认只读。工作目录取自服务启动目录，委派前请用 qoder_list 核对路径。如需编辑或指定固定目录，请改用下方的手动安装方式。
+
+```sh
+codex plugin marketplace add https://github.com/Pinksheepa/qoder-mcp.git
+codex plugin add qoder-mcp@pinksheepa
+```
+
 ## 安装
 
 需要 Linux、Python 3.11 或更高版本和已登录的 Qoder CLI。已验证中国版 1.1.81，国际版尚未验证。在仓库根目录运行以下命令，替换目标项目路径。
@@ -34,3 +43,6 @@ codex mcp add qoder-local -- "$PWD/.venv/bin/qoder-mcp" --workspace /项目绝�
 - `qoder_cancel(job_id)` 请求停止任务。处于 cancelling 状态时继续查询，直到任务结束。任务可能抢先完成。取消不会回滚文件或退还额度。
 - `qoder_usage(job_id)` 查看单次任务的额度、美元和 Token 数据。省略 job_id 则汇总工作区历史。reported_jobs 表示各指标的上报任务数，没有上报的指标为 null。统计仅反映 CLI 返回值，无法推算账户余额。
 - 将仓库中的 [qoder-delegate](skills/qoder-delegate/SKILL.md) 所在目录复制到 ~/.codex/skills，在新会话中使用 `$qoder-delegate`。
+
+
+[MIT License](LICENSE) © 2026 Pinksheepa

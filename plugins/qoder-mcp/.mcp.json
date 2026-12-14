@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qoder-mcp": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/Pinksheepa/qoder-mcp.git@v0.2.1", "qoder-mcp", "--workspace", "."],
+      "startup_timeout_sec": 120
+    }
+  }
+}

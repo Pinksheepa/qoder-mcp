@@ -1,0 +1,16 @@
+{
+  "name": "qoder-mcp",
+  "version": "0.2.1",
+  "description": "Delegate read-only tasks to your local Qoder CLI, inspect results and resume sessions.",
+  "author": {"name": "Pinksheepa"},
+  "homepage": "https://github.com/Pinksheepa/qoder-mcp",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Qoder MCP",
+    "shortDescription": "Delegate read-only tasks to Qoder CLI",
+    "longDescription": "Requires Linux, Git, uvx, Python 3.11+ and a logged-in Qoder CLI. Verify the workspace via qoder_list before sending code to Qoder.",
+    "category": "Developer Tools"
+  }
+}

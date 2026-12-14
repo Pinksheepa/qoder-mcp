@@ -1,0 +1,12 @@
+{
+  "name": "pinksheepa",
+  "interface": {"displayName": "Pinksheepa Plugins"},
+  "plugins": [
+    {
+      "name": "qoder-mcp",
+      "source": {"source": "local", "path": "./plugins/qoder-mcp"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Developer Tools"
+    }
+  ]
+}

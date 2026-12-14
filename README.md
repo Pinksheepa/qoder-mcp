@@ -4,6 +4,15 @@
 
 An independent stdio MCP server for delegating tasks to a local Qoder CLI. Start a job, review its output and file changes, then send feedback to the same session.
 
+## Codex marketplace
+
+Requires Linux, Git, uvx, Python 3.11+ and a logged-in Qoder CLI. Restart Codex after installation. The plugin uses the launch working directory and read-only tools. Confirm the workspace with qoder_list before delegating. Use the manual setup below instead if you need editing or an explicit workspace. The plugin installs the server directly from the GitHub tag and bundles the delegate skill.
+
+```sh
+codex plugin marketplace add https://github.com/Pinksheepa/qoder-mcp.git
+codex plugin add qoder-mcp@pinksheepa
+```
+
 ## Local install
 
 Use Python 3.11+ on Linux with a logged-in Qoder CLI. Tested with Qoder CLI CN 1.1.81. From this checkout, create a virtual environment and register a distinct Codex server for a trusted workspace.
@@ -45,3 +54,6 @@ uv run python tests/live.py
 - `qoder_cancel(job_id)` requests a stop. Poll through cancelling until terminal. A job may finish before the request takes effect. Cancellation does not undo writes or charges.
 - `qoder_usage(job_id)` shows reported credits, USD and tokens. Omit job_id for the workspace sum. Each reported_jobs count describes coverage. Missing metrics are null when no job reports them. CLI totals are not an account balance.
 - Install [qoder-delegate](skills/qoder-delegate/SKILL.md) by copying its directory into ~/.codex/skills. Invoke with `$qoder-delegate` in a fresh session.
+
+
+[MIT License](LICENSE) © 2026 Pinksheepa
