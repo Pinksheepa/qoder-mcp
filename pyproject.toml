@@ -1,0 +1,14 @@
+[project]
+name = "qoder-mcp"
+version = "0.2.0"
+description = "Local MCP server for asynchronous Qoder CLI tasks and review iterations"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["mcp>=1.12,<2"]
+
+[project.scripts]
+qoder-mcp = "qoder_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
